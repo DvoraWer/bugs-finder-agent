@@ -11,8 +11,8 @@ Both were read-only. Neither ran anything paid or networked. The offline suite p
 All 3 high- and 12 medium-severity findings are fixed. Each fix followed the same order: a failing test, the fix, then `pytest -m "not e2e"`. The low-severity documentation findings (#18–#22, #24) are fixed as part of bringing DECISIONS.md and the README up to date. Every other low-severity finding is marked "known, not fixed", with the reason it is acceptable in the Fixes column.
 
 - **Offline suite now:** 161 passed, 1 skipped (the symlink test needs Developer Mode or admin on Windows), up from 63.
-- **Not re-run after the fixes:** the e2e suite (it costs money). One real run per variant did happen after the fixes, through the Streamlit smoke check (runs 20261214-013538 and 013557): both reports have every heading and 4 of 4 planted issues, and neither contains the canary. The SDK run counted 3 turns under the new model-call count (#4). The forced-report path (#4) and mid-run API errors (#9) are covered by unit tests only.
-- **Added:** `SPEC.md` is now in the project root.
+- **e2e after the fixes:** `pytest -m e2e` 10 passed (both variants, real API). Both variants made 3 model calls per run under the new turn count (#4). The forced-report path (#4) and mid-run API errors (#9) did not occur in real runs, so only unit tests cover them.
+- **Added:** `docs/SPEC.md`. SPEC, DECISIONS and REVIEW now live in `docs/`, so the paths like `DECISIONS.md item 19` in the table below refer to `docs/DECISIONS.md`, and `README.md:NN` line numbers refer to the README as it was at review time.
 
 ## Summary
 
