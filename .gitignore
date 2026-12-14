@@ -1,0 +1,9 @@
+.env
+venv/
+.venv/
+reports/
+runs.csv
+__pycache__/
+.pytest_cache/
+# the sample project's planted canary .env must be committed for the leak test
+!sample_project/.env

@@ -1,0 +1,8 @@
+﻿anthropic
+claude-agent-sdk
+python-dotenv
+streamlit
+pytest
+pandas
+truststore
+cryptography
